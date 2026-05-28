@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+python-multipart==0.0.20
+pyyaml==6.0.2
+httpx==0.28.1
+sse-starlette==2.2.1
+langgraph==0.3.27
+langchain-core==0.3.86
+langchain-openai==0.2.14
+langgraph-checkpoint==2.1.2
+langgraph-checkpoint-sqlite==2.0.10
+aiosqlite==0.20.0
+pypdf==5.1.0
+python-docx==1.1.2
+orjson==3.10.12
