@@ -1,0 +1,6 @@
+import sys
+# 强制stdout使用utf‑8
+sys.stdout.reconfigure(encoding="utf-8")
+
+def webhook_test():
+    print("EvoAgent webhook test")
